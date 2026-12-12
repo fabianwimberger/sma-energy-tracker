@@ -39,9 +39,18 @@ VENDOR_FILES = {
         "@fontsource/space-grotesk@5.3.0/files/space-grotesk-latin-700-normal.woff2",
         "35f8aec56cfd5cbfdb03cc68733a54a0b05bb3617ffcd5fd332badc0b045ca55",
     ),
+    # OFL texts must accompany the redistributed fonts (OFL-1.1 condition).
+    "fonts/space-grotesk-700-OFL.txt": (
+        "@fontsource/space-grotesk@5.3.0/LICENSE",
+        "18a4de52385f6b988782639d5d0cc1326e5a8c2de9a7f01d7b20d9aedcc60943",
+    ),
     "fonts/ibm-plex-mono-500.woff2": (
         "@fontsource/ibm-plex-mono@5.3.0/files/ibm-plex-mono-latin-500-normal.woff2",
         "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22",
+    ),
+    "fonts/ibm-plex-mono-500-OFL.txt": (
+        "@fontsource/ibm-plex-mono@5.3.0/LICENSE",
+        "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f",
     ),
 }
 
